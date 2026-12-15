@@ -1,0 +1,12 @@
+MENJALANKAN BACKEND MOVETRACK
+
+1. Pastikan MySQL dan PHP PDO MySQL tersedia.
+2. Dari folder ini, import database: `mysql -u root < movetrack.sql`. Jika MySQL memakai password atau akun berbeda, sesuaikan perintah dan kredensial di `config.php`.
+3. Jalankan server PHP dari folder `backend_mysql`: `php -S 0.0.0.0:8000`.
+4. Buka alamat `http://localhost:8000/api.php?action=list` di browser komputer. Respons JSON menandakan endpoint PHP dapat dijangkau.
+5. Untuk Android Emulator, URL API default adalah `http://10.0.2.2:8000/`.
+6. Untuk HP fisik, hubungkan HP dan komputer ke Wi-Fi yang sama. Tambahkan baris berikut di `MoveTrack_XML_Kotlin/local.properties`, ganti IP dengan alamat IPv4 komputer:
+   `movetrack.apiBaseUrl=http://192.168.1.10:8000/`
+7. Pastikan firewall komputer mengizinkan koneksi masuk ke port 8000, lalu sync/build ulang aplikasi.
+
+Login aplikasi saat ini lokal: `demo` / `demo123`. Data aktivitas Dashboard, Daftar, Detail, Form tambah/ubah, dan hapus diakses lewat API PHP/MySQL. Tombol Keluar tersedia di bagian atas Dashboard.

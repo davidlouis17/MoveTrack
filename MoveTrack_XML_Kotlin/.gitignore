@@ -1,0 +1,14 @@
+# Gradle and Android build output
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+**/local.properties
+*.iml
+
+# Android Studio local state
+.idea/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
